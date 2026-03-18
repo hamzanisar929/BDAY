@@ -11,7 +11,7 @@ const MusicPlayer = () => {
     // Create audio element with a medieval-style ambient track
     // Using a royalty-free medieval/fantasy music URL
     audioRef.current = new Audio(
-      "../../public/The Stranglers Golden Brown (But its the best part looped).mp3",
+      "/The Stranglers Golden Brown (But its the best part looped).mp3",
     );
     audioRef.current.loop = true;
     audioRef.current.volume = 0.3;
